@@ -1,0 +1,130 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "key": "CAUM",
+      "name": "Other work (not under a project)",
+      "space": "CAUM",
+      "spaceName": "[Client A] Upgrade and Migration of instances",
+      "other": true
+    },
+    {
+      "id": "2",
+      "key": "CBUM",
+      "name": "Other work (not under a project)",
+      "space": "CBUM",
+      "spaceName": "[Client B] Upgrade and Migration of instances",
+      "other": true
+    },
+    {
+      "id": "3",
+      "key": "IBSAPP",
+      "name": "Other work (not under a project)",
+      "space": "IBSAPP",
+      "spaceName": "ACME: Business Services Applications Team",
+      "other": true
+    },
+    {
+      "id": "4",
+      "key": "IBSPM",
+      "name": "Other work (not under a project)",
+      "space": "IBSPM",
+      "spaceName": "ACME: Business Services Performance Management",
+      "other": true
+    },
+    {
+      "id": "5",
+      "key": "ICAI",
+      "name": "Other work (not under a project)",
+      "space": "ICAI",
+      "spaceName": "ACME: ConversationalAI",
+      "other": true
+    },
+    {
+      "id": "6",
+      "key": "ICC-95",
+      "name": "[ACME] Internal CRM Solution_PRODUCT",
+      "space": "ICC",
+      "spaceName": "ACME: Creatio CRM"
+    },
+    {
+      "id": "7",
+      "key": "ICC",
+      "name": "Other work (not under a project)",
+      "space": "ICC",
+      "spaceName": "ACME: Creatio CRM",
+      "other": true
+    },
+    {
+      "id": "8",
+      "key": "ICP",
+      "name": "Other work (not under a project)",
+      "space": "ICP",
+      "spaceName": "ACME: Creatio Client C",
+      "other": true
+    },
+    {
+      "id": "9",
+      "key": "ICT-82",
+      "name": "[ACME CVM] Creatio rebuild",
+      "space": "ICT",
+      "spaceName": "ACME: Creatio Team"
+    },
+    {
+      "id": "10",
+      "key": "ICT",
+      "name": "Other work (not under a project)",
+      "space": "ICT",
+      "spaceName": "ACME: Creatio Team",
+      "other": true
+    },
+    {
+      "id": "11",
+      "key": "ICVM",
+      "name": "Other work (not under a project)",
+      "space": "ICVM",
+      "spaceName": "ACME: Customer Value Management",
+      "other": true
+    },
+    {
+      "id": "12",
+      "key": "TT",
+      "name": "Other work (not under a project)",
+      "space": "TT",
+      "spaceName": "ACME: Telephony Technology",
+      "other": true
+    },
+    {
+      "id": "13",
+      "key": "IIT",
+      "name": "Other work (not under a project)",
+      "space": "IIT",
+      "spaceName": "ACME: Infrastructure Team",
+      "other": true
+    },
+    {
+      "id": "14",
+      "key": "INT",
+      "name": "Other work (not under a project)",
+      "space": "INT",
+      "spaceName": "ACME: Internal Issues",
+      "other": true
+    },
+    {
+      "id": "15",
+      "key": "IPMT",
+      "name": "Other work (not under a project)",
+      "space": "IPMT",
+      "spaceName": "ACME: Project Management Team",
+      "other": true
+    },
+    {
+      "id": "16",
+      "key": "ISDT",
+      "name": "Other work (not under a project)",
+      "space": "ISDT",
+      "spaceName": "ACME: Software Development Team",
+      "other": true
+    }
+  ]
+}

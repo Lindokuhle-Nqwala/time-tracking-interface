@@ -1,0 +1,133 @@
+{
+  "ICT-82": [
+    {
+      "code": "ICT-290",
+      "name": "Setup",
+      "depth": 0
+    },
+    {
+      "code": "ICT-293",
+      "name": "Bind all data",
+      "depth": 1
+    },
+    {
+      "code": "ICT-292",
+      "name": "Workspace for Sales and Marketing",
+      "depth": 1
+    },
+    {
+      "code": "ICT-291",
+      "name": "RBAC",
+      "depth": 1
+    },
+    {
+      "code": "ICT-87",
+      "name": "CRM (C360, Leads, Workflow)",
+      "depth": 0
+    },
+    {
+      "code": "ICT-92",
+      "name": "Contacts",
+      "depth": 1
+    }
+  ],
+  "ICC-95": [
+    {
+      "code": "ICC-52",
+      "name": "[Internal] Fix Environment",
+      "depth": 0
+    },
+    {
+      "code": "ICC-51",
+      "name": "[Internal] Build Projects Section",
+      "depth": 0
+    }
+  ],
+  "ICT": [
+    {
+      "code": "ICT-71",
+      "name": "Creatio Training",
+      "depth": 0,
+      "group": "training"
+    }
+  ],
+  "ICC": [
+    {
+      "code": "ICC-50",
+      "name": "[Internal] Update Accounts Section",
+      "depth": 0
+    },
+    {
+      "code": "ICC-49",
+      "name": "[Internal] Update Contacts Section",
+      "depth": 0
+    },
+    {
+      "code": "ICC-48",
+      "name": "[Internal] Update Lead Section",
+      "depth": 0
+    },
+    {
+      "code": "ICC-47",
+      "name": "[Internal] Update Opportunity Section",
+      "depth": 0
+    },
+    {
+      "code": "ICC-43",
+      "name": "Requirements & Scoping & Demo Meetings",
+      "depth": 0
+    },
+    {
+      "code": "ICC-53",
+      "name": "[Internal] Data migration",
+      "depth": 0
+    },
+    {
+      "code": "ICC-44",
+      "name": "[Internal] Work Flows",
+      "depth": 0
+    },
+    {
+      "code": "ICC-45",
+      "name": "[Internal] Dashboards",
+      "depth": 0
+    },
+    {
+      "code": "ICC-46",
+      "name": "User roles/Access rights",
+      "depth": 0
+    },
+    {
+      "code": "ICC-39",
+      "name": "Epic test",
+      "depth": 0
+    }
+  ],
+  "INT": [
+    {
+      "code": "INT-4",
+      "name": "Internal Meeting",
+      "depth": 0,
+      "group": "meetings"
+    }
+  ],
+  "SIP": [
+    {
+      "code": "SIP-274",
+      "name": "Silvertree Capstone project work",
+      "depth": 0
+    }
+  ],
+  "IBSAPP": [
+    {
+      "code": "IBSAPP-1",
+      "name": "Application Development",
+      "depth": 0
+    },
+    {
+      "code": "IBSAPP-2",
+      "name": "Bug Fixes",
+      "depth": 0
+    }
+  ]
+}
